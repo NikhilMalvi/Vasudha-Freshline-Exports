@@ -33,7 +33,7 @@ export const QuickContactDrawer: React.FC<QuickContactDrawerProps> = ({
     const text = encodeURIComponent(
       `Hello Vasudha Freshline Exports LLP trade desk, I am inquiring about container availability and FOB/CIF quote for ${selectedProduct}.`
     );
-    window.open(`https://wa.me/?text=${text}`, '_blank');
+    window.open(`https://wa.me/918980797369?text=${text}`, '_blank');
   };
 
   return (
@@ -238,10 +238,10 @@ export const QuickContactDrawer: React.FC<QuickContactDrawerProps> = ({
                     Direct Commercial Line
                   </span>
                   <a
-                    href="tel:+919823045812"
+                    href="tel:+918980797369"
                     style={{ fontSize: '15px', color: 'var(--navy)', fontWeight: 500, textDecoration: 'none' }}
                   >
-                    +91 98230 45812 / +91 253 257 8941
+                    +91 89807 97369
                   </a>
                 </div>
               </div>

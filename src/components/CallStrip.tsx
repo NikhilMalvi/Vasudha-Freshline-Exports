@@ -16,9 +16,9 @@ const WhatsAppInlineIcon: React.FC<{ size?: number; color?: string }> = ({ size 
 
 export const CallStrip: React.FC<CallStripProps> = ({
   title = "Have questions? We're a short call away.",
-  phone = "+91 00000 00000",
+  phone = "+91 89807 97369",
   hours = "Mon – Sat: 9 AM – 7 PM IST",
-  whatsappUrl = "https://wa.me/910000000000?text=Hello%20Vasudha%20Freshline%20Exports%20LLP,%20I%20have%20an%20enquiry.",
+  whatsappUrl = "https://wa.me/918980797369?text=Hello%20Vasudha%20Freshline%20Exports%20LLP,%20I%20have%20an%20enquiry.",
 }) => {
   return (
     <div className="call-strip">

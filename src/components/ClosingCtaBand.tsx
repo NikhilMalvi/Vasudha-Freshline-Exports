@@ -17,8 +17,8 @@ const WhatsAppInlineIcon: React.FC<{ size?: number; color?: string }> = ({ size 
 export const ClosingCtaBand: React.FC<ClosingCtaBandProps> = ({
   onOpenRfq,
   onRequestQuote,
-  phone = '+91 00000 00000',
-  whatsappUrl = 'https://wa.me/910000000000?text=Hello%20Vasudha%20Freshline%20Exports%20LLP,%20I%20would%20like%20to%20request%20a%20container%20quote.',
+  phone = '+91 89807 97369',
+  whatsappUrl = 'https://wa.me/918980797369?text=Hello%20Vasudha%20Freshline%20Exports%20LLP,%20I%20would%20like%20to%20request%20a%20container%20quote.',
 }) => {
   const handleQuoteClick = () => {
     if (onOpenRfq) {

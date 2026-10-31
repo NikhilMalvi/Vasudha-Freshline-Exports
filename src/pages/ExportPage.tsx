@@ -450,7 +450,7 @@ export const ExportPage: React.FC<ExportPageProps> = ({ onOpenRfq }) => {
                 Request a quote
               </button>
               <a
-                href="https://wa.me/?text=Inquiry%20regarding%20container%20shipping%20and%20logistics."
+                href="https://wa.me/918980797369?text=Inquiry%20regarding%20container%20shipping%20and%20logistics."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-secondary"

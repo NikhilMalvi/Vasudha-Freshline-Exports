@@ -114,7 +114,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
       : gridArticles.filter((a) => a.category === selectedCategory);
 
   const whatsappUrl =
-    'https://wa.me/910000000000?text=Hello%20Vasudha%20Freshline%20Exports%20LLP,%20I%20would%20like%20to%20learn%20more%20about%20your%20produce%20updates.';
+    'https://wa.me/918980797369?text=Hello%20Vasudha%20Freshline%20Exports%20LLP,%20I%20would%20like%20to%20learn%20more%20about%20your%20produce%20updates.';
 
   const handleCopyLink = () => {
     navigator.clipboard?.writeText(window.location.href);

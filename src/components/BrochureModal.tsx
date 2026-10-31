@@ -339,7 +339,7 @@ export const BrochureModal: React.FC<BrochureModalProps> = ({ isOpen, onClose, o
                 Vasudha Freshline Exports LLP — Trade Enquiries
               </div>
               <div style={{ fontSize: '13px', color: 'var(--muted)', marginTop: '2px' }}>
-                Email: trade@vasudhafreshline.com · Phone/WhatsApp: +91 98230 45812 / +91 253 257 8941
+                Email: trade@vasudhafreshline.com · Phone/WhatsApp: +91 89807 97369
               </div>
             </div>
 

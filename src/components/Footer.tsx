@@ -181,7 +181,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate = () => {} }) => {
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                 <Phone size={17} style={{ color: 'var(--olive-light)', flexShrink: 0 }} />
-                <a href="tel:+910000000000" style={{ color: 'inherit' }}>+91 00000 00000</a>
+                <a href="tel:+918980797369" style={{ color: 'inherit' }}>+91 89807 97369</a>
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                 <Mail size={17} style={{ color: 'var(--olive-light)', flexShrink: 0 }} />

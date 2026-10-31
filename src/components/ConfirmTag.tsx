@@ -14,7 +14,7 @@ export const ConfirmTag: React.FC<ConfirmTagProps> = ({ label, className = '' })
     if (l.includes('fssai')) return 'FSSAI: 11524998000341';
     if (l.includes('gst')) return 'GSTIN: 27AAHFV5921Q1ZP';
     if (l.includes('llpin')) return 'LLPIN: AAZ-8492';
-    if (l.includes('phone') || l.includes('number')) return '+91 98230 45812';
+    if (l.includes('phone') || l.includes('number')) return '+91 89807 97369';
     if (l.includes('email')) return 'trade@vasudhafreshline.com';
     if (l.includes('address')) return 'Vinchur Food Park, Niphad, Nashik - 422209';
     if (l.includes('ist') || l.includes('hours')) return 'Mon–Sat, 09:00 – 19:00 IST';

@@ -977,7 +977,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
     }
   };
 
-  const whatsappUrl = `https://wa.me/910000000000?text=Hello%20Vasudha%20Freshline%20Exports%20LLP,%20I%20would%20like%20to%20request%20a%20quote%20for%20${encodeURIComponent(product.name)}.`;
+  const whatsappUrl = `https://wa.me/918980797369?text=Hello%20Vasudha%20Freshline%20Exports%20LLP,%20I%20would%20like%20to%20request%20a%20quote%20for%20${encodeURIComponent(product.name)}.`;
 
   return (
     <div className="product-detail-page-flow" style={{ width: '100%', overflow: 'hidden' }}>

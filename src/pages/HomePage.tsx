@@ -200,7 +200,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenRfq }) => 
   };
 
   const whatsappUrl =
-    'https://wa.me/910000000000?text=Hello%20Vasudha%20Freshline%20Exports%20LLP,%20I%20would%20like%20to%20request%20an%20export%20quotation.';
+    'https://wa.me/918980797369?text=Hello%20Vasudha%20Freshline%20Exports%20LLP,%20I%20would%20like%20to%20request%20an%20export%20quotation.';
 
   // ---------------------------------------------------------------------------
   // 5. MARKETS DATA (Two drift rows)
@@ -1966,7 +1966,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenRfq }) => 
                   </div>
                   <div style={{ minWidth: 0, flex: 1 }}>
                     <h3 style={{ fontSize: '18px', margin: '0 0 2px 0' }}>WhatsApp</h3>
-                    <div style={{ fontSize: '15px', fontWeight: 700, color: 'var(--navy)' }}>+91 00000 00000</div>
+                    <div style={{ fontSize: '15px', fontWeight: 700, color: 'var(--navy)' }}>+91 89807 97369</div>
                     <div style={{ fontSize: '13px', color: 'var(--muted)' }}>Typically replies in 15 minutes</div>
                   </div>
                 </div>
@@ -2008,13 +2008,13 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenRfq }) => 
                   </div>
                   <div style={{ minWidth: 0, flex: 1 }}>
                     <h3 style={{ fontSize: '18px', margin: '0 0 2px 0' }}>Call us</h3>
-                    <div style={{ fontSize: '15px', fontWeight: 700, color: 'var(--navy)' }}>+91 00000 00000</div>
+                    <div style={{ fontSize: '15px', fontWeight: 700, color: 'var(--navy)' }}>+91 89807 97369</div>
                     <div style={{ fontSize: '13px', color: 'var(--muted)' }}>Mon – Sat: 9 AM – 7 PM IST</div>
                   </div>
                 </div>
 
                 <a
-                  href="tel:+910000000000"
+                  href="tel:+918980797369"
                   className="btn-secondary"
                   style={{ height: '42px', minHeight: '42px', padding: '0 20px', fontSize: '14px', flexShrink: 0 }}
                 >

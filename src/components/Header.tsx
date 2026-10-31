@@ -214,9 +214,9 @@ export const Header: React.FC<HeaderProps> = ({
 
         {/* Right: Phone (hidden on tablet/mobile) + Request a quote button */}
         <div className="header-actions">
-          <a href="tel:+910000000000" className="header-phone" aria-label="Call +91 00000 00000">
+          <a href="tel:+918980797369" className="header-phone" aria-label="Call +91 89807 97369">
             <Phone size={16} style={{ color: 'var(--olive)' }} />
-            <span>+91 00000 00000</span>
+            <span>+91 89807 97369</span>
           </a>
 
           <button
@@ -361,7 +361,7 @@ export const Header: React.FC<HeaderProps> = ({
 
           <div style={{ paddingTop: '24px', borderTop: '1px solid var(--line)', display: 'flex', flexDirection: 'column', gap: '14px' }}>
             <a
-              href="tel:+910000000000"
+              href="tel:+918980797369"
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
@@ -373,7 +373,7 @@ export const Header: React.FC<HeaderProps> = ({
               }}
             >
               <Phone size={18} style={{ color: 'var(--olive)' }} />
-              <span>+91 00000 00000</span>
+              <span>+91 89807 97369</span>
             </a>
 
             <button

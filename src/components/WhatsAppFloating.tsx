@@ -33,7 +33,7 @@ export const WhatsAppFloating: React.FC<WhatsAppFloatingProps> = ({ onOpenRfq = 
   const [showStickyBar, setShowStickyBar] = useState(false);
 
   const whatsappUrl =
-    'https://wa.me/910000000000?text=Hello%20Vasudha%20Freshline%20Exports%20LLP,%20I%20would%20like%20to%20request%20an%20export%20quotation.';
+    'https://wa.me/918980797369?text=Hello%20Vasudha%20Freshline%20Exports%20LLP,%20I%20would%20like%20to%20request%20an%20export%20quotation.';
 
   useEffect(() => {
     const handleScroll = () => {

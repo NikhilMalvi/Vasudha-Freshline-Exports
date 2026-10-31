@@ -53,7 +53,7 @@ export const RfqModal: React.FC<RfqModalProps> = ({ isOpen, onClose, initialProd
 - Buyer Company: ${formData.companyName || '[Company]'}
 - Contact: ${formData.contactName || '[Name]'}`;
 
-    const url = `https://wa.me/910000000000?text=${encodeURIComponent(message)}`;
+    const url = `https://wa.me/918980797369?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');
   };
 

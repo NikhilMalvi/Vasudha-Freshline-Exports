@@ -67,7 +67,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate, onOpenRfq 
   };
 
   const whatsappUrl =
-    'https://wa.me/910000000000?text=Hello%20Vasudha%20Freshline%20Exports%20LLP,%20I%20have%20an%20enquiry.';
+    'https://wa.me/918980797369?text=Hello%20Vasudha%20Freshline%20Exports%20LLP,%20I%20have%20an%20enquiry.';
 
   return (
     <div className="contact-page-flow" style={{ width: '100%', overflow: 'hidden' }}>
@@ -602,10 +602,10 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate, onOpenRfq 
                   <div>
                     <div style={{ fontSize: '13px', color: 'var(--muted)', marginBottom: '2px' }}>Phone</div>
                     <a
-                      href="tel:+910000000000"
+                      href="tel:+918980797369"
                       style={{ fontSize: '17px', fontWeight: 700, color: 'var(--navy)', textDecoration: 'none' }}
                     >
-                      +91 00000 00000
+                      +91 89807 97369
                     </a>
                   </div>
                 </div>
@@ -651,7 +651,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate, onOpenRfq 
                         gap: '6px',
                       }}
                     >
-                      <span>Chat with us</span>
+                      <span>+91 89807 97369</span>
                       <ArrowRight size={14} style={{ color: 'var(--blue)' }} />
                     </a>
                   </div>

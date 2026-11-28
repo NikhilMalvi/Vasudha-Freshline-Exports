@@ -140,6 +140,27 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
       img: IMAGES.groundnutsSacks,
       caption: 'Stitched PP and burlap jute sacks stacked on export pallets.',
     },
+    {
+      id: 16,
+      title: 'Aged 1121 Basmati rice scoop',
+      category: 'Sourcing',
+      img: IMAGES.riceBasmatiScoop,
+      caption: 'Extra-long pearly-white 1121 Basmati kernels sorted for aged export contracts.',
+    },
+    {
+      id: 17,
+      title: 'Golden Sella and Steam Basmati bowls',
+      category: 'Sourcing',
+      img: IMAGES.riceGoldenSella,
+      caption: 'Amber-gold parboiled Sella compared beside pearly-white steam Basmati grain.',
+    },
+    {
+      id: 18,
+      title: 'Sortex rice mill quality tray',
+      category: 'Packing',
+      img: IMAGES.riceSortexInspection,
+      caption: 'Optical Sortex inspection verifying 99.5%+ purity and low broken percentage.',
+    },
   ];
 
   const filteredItems =

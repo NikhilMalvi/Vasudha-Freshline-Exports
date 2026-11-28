@@ -373,11 +373,12 @@ const PRODUCTS_DATA: Record<string, ProductConfig> = {
     tintVar: 'var(--saffron-tint)',
     badgeClass: 'badge-saffron',
     sentence: 'Basmati and non-basmati rice, shipped in bulk and bagged container lots.',
-    mainImage: IMAGES.riceGrains,
+    mainImage: IMAGES.riceBasmatiScoop,
     thumbnails: [
-      IMAGES.riceGrains,
-      IMAGES.riceSack,
-      IMAGES['06-rice-grains-scoop'],
+      IMAGES.riceBasmatiScoop,
+      IMAGES.riceGoldenSella,
+      IMAGES.riceSortexInspection,
+      IMAGES.riceExportSacks,
     ],
     floatingCard: {
       season: 'Year-round (Aged stock)',
@@ -390,6 +391,13 @@ const PRODUCTS_DATA: Record<string, ProductConfig> = {
       packing: '10kg / 25kg / 50kg bags',
       moq: '1 container (FCL)',
     },
+    itemsWeSupply: [
+      { name: '1121 Raw & Steam Basmati', img: IMAGES.riceBasmatiScoop },
+      { name: '1121 Golden Sella (Parboiled)', img: IMAGES.riceGoldenSella },
+      { name: 'Sortex 1509 & Traditional Basmati', img: IMAGES.riceSortexInspection },
+      { name: 'Sona Masoori & Non-Basmati', img: IMAGES.heroRiceWide },
+      { name: 'PP, BOPP & Burlap Export Sacks', img: IMAGES.riceExportSacks },
+    ],
     specGroups: [
       {
         title: 'PRODUCT',
@@ -444,17 +452,17 @@ const PRODUCTS_DATA: Record<string, ProductConfig> = {
       {
         title: 'Sortex Cleaning',
         desc: 'Advanced optical color sorters removing broken kernels and foreign particles to 99.5% purity.',
-        img: IMAGES.packhouseInspection,
+        img: IMAGES.riceSortexInspection,
       },
       {
         title: 'Moisture Barrier Packing',
-        desc: 'Laminated moisture-proof bags maintaining grain dryness below 12.5%.',
-        img: IMAGES.riceSack,
+        desc: 'Laminated PP, BOPP, and burlap sacks maintaining grain dryness below 12.5%.',
+        img: IMAGES.riceExportSacks,
       },
       {
-        title: 'Container Lining & Desiccants',
-        desc: 'Heavy kraft paper insulation and hanging silica gel bags protecting cargo during ocean transit.',
-        img: IMAGES.containerLoading,
+        title: 'Varieties & Grading Verification',
+        desc: 'Dual lab inspection of Golden Sella parboiled and aged white Basmati grain elongation prior to loading.',
+        img: IMAGES.riceGoldenSella,
       },
     ],
     faq: [

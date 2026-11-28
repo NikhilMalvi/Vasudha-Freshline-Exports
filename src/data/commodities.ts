@@ -366,22 +366,22 @@ export const PRODUCTS_DATA: Record<string, ProductDetailData> = {
     },
     packingPhotos: [
       {
-        label: '1121 Basmati raw and steam grains measured against calibrated metric ruler',
-        subtext: 'Documentary photograph · Neutral surface · 4:5',
-        aspectRatio: '4:5',
-        src: IMAGES.rice,
+        label: '1121 Basmati extra-long aged grains in rustic wooden scoop',
+        subtext: 'Documentary photograph · Neutral surface · 4:3',
+        aspectRatio: '3:2',
+        src: IMAGES.riceBasmatiScoop,
       },
       {
-        label: 'Palletized 25kg BOPP laminated rice bags ready for container loading',
-        subtext: 'Documentary photograph · Dry warehousing yard · 3:2',
+        label: '1121 Golden Sella parboiled vs. pearly-white Raw & Steam Basmati',
+        subtext: 'Documentary photograph · Linen inspection table · 4:3',
         aspectRatio: '3:2',
-        src: IMAGES.riceGrains,
+        src: IMAGES.riceGoldenSella,
       },
       {
-        label: 'Stuffing 20ft dry container with kraft paper lining and desiccant packs',
-        subtext: 'Documentary photograph · JNPT logistics park · 3:2',
+        label: 'Palletized white PP and burlap jute rice sacks in clean export warehouse',
+        subtext: 'Documentary photograph · Dry warehousing yard · 4:3',
         aspectRatio: '3:2',
-        src: IMAGES.riceSack,
+        src: IMAGES.riceExportSacks,
       },
     ],
     qualityCertifications: [

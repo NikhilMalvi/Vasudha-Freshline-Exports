@@ -33,13 +33,13 @@ export const IMAGES: Record<string, string> = {
   onionsSortingHands: 'https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=1200&q=80',
   '05-onions-sorting-hands': 'https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=1200&q=80',
 
-  // 06-rice-grains-scoop (Home hero, Products, Rice page)
-  riceGrains: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1200&q=80',
-  '06-rice-grains-scoop': 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1200&q=80',
+  // 06-rice-grains-scoop (Home, Products, Rice page)
+  riceGrains: '/images/20-rice-basmati-scoop.jpg',
+  '06-rice-grains-scoop': '/images/20-rice-basmati-scoop.jpg',
 
   // 07-rice-sacks (Rice page, Gallery)
-  riceSack: 'https://images.unsplash.com/photo-1594489428504-5c0c480a15fd?auto=format&fit=crop&w=1200&q=80',
-  '07-rice-sacks': 'https://images.unsplash.com/photo-1594489428504-5c0c480a15fd?auto=format&fit=crop&w=1200&q=80',
+  riceSack: '/images/23-rice-sacks-packhouse.jpg',
+  '07-rice-sacks': '/images/23-rice-sacks-packhouse.jpg',
 
   // 08-spices-bowls (Products, Spices page)
   spices: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80',
@@ -100,7 +100,7 @@ export const IMAGES: Record<string, string> = {
 
   // Fallback commodity keys
   pomegranates: 'https://images.unsplash.com/photo-1541344999736-83eca272f6fc?auto=format&fit=crop&w=1000&q=80',
-  rice: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1000&q=80',
+  rice: '/images/20-rice-basmati-scoop.jpg',
 
   // 17-19: Groundnuts (Products index, Home, Groundnuts detail, Gallery)
   groundnuts: '/images/17-groundnuts-kernels.jpg',
@@ -110,6 +110,16 @@ export const IMAGES: Record<string, string> = {
   '18-groundnuts-blanched-pods': '/images/18-groundnuts-blanched-pods.jpg',
   groundnutsSacks: '/images/19-groundnuts-sacks.jpg',
   '19-groundnuts-sacks': '/images/19-groundnuts-sacks.jpg',
+
+  // 20-23: Rice varieties & processing (Rice product page & Gallery)
+  riceBasmatiScoop: '/images/20-rice-basmati-scoop.jpg',
+  '20-rice-basmati-scoop': '/images/20-rice-basmati-scoop.jpg',
+  riceGoldenSella: '/images/21-rice-golden-sella.jpg',
+  '21-rice-golden-sella': '/images/21-rice-golden-sella.jpg',
+  riceSortexInspection: '/images/22-rice-sortex-inspection.jpg',
+  '22-rice-sortex-inspection': '/images/22-rice-sortex-inspection.jpg',
+  riceExportSacks: '/images/23-rice-sacks-packhouse.jpg',
+  '23-rice-sacks-packhouse': '/images/23-rice-sacks-packhouse.jpg',
 };
 
 export interface ShoppingListItem {
@@ -262,5 +272,29 @@ export const SHOPPING_LIST_MAPPING: Record<string, ShoppingListItem> = {
     searchWords: 'groundnut jute pp export sacks pallets',
     usedOn: 'Groundnuts packing, Gallery',
     url: IMAGES['19-groundnuts-sacks'],
+  },
+  '20-rice-basmati-scoop': {
+    fileName: '20-rice-basmati-scoop',
+    searchWords: 'aged 1121 basmati rice wooden scoop burlap',
+    usedOn: 'Home, Products, Rice detail hero',
+    url: IMAGES['20-rice-basmati-scoop'],
+  },
+  '21-rice-golden-sella': {
+    fileName: '21-rice-golden-sella',
+    searchWords: 'golden sella parboiled vs white basmati rice bowls',
+    usedOn: 'Rice varieties, Rice detail thumbnails, Gallery',
+    url: IMAGES['21-rice-golden-sella'],
+  },
+  '22-rice-sortex-inspection': {
+    fileName: '22-rice-sortex-inspection',
+    searchWords: 'rice mill sortex quality inspection slate tray',
+    usedOn: 'Rice grading, Rice detail thumbnails, Gallery',
+    url: IMAGES['22-rice-sortex-inspection'],
+  },
+  '23-rice-sacks-packhouse': {
+    fileName: '23-rice-sacks-packhouse',
+    searchWords: 'basmati rice pp jute export sacks pallets',
+    usedOn: 'Rice packing, Rice detail thumbnails, Gallery',
+    url: IMAGES['23-rice-sacks-packhouse'],
   },
 };

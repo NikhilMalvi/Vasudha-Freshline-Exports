@@ -23,6 +23,10 @@ Place your downloaded stock photos here using the filenames below. Once added, t
 | `17-groundnuts-kernels` | Raw shelled groundnut kernels in wooden scoop | Home, Products, Groundnuts page |
 | `18-groundnuts-blanched-pods` | Unshelled groundnut pods & blanched kernels | Groundnuts page, Gallery |
 | `19-groundnuts-sacks` | Jute and PP sacks of groundnuts on pallets | Groundnuts packing, Gallery |
+| `20-rice-basmati-scoop` | Aged 1121 Basmati rice in wooden scoop | Home, Products, Rice hero |
+| `21-rice-golden-sella` | Golden Sella parboiled vs. White Basmati bowls | Rice varieties, Gallery |
+| `22-rice-sortex-inspection` | Sortex-graded rice inspection tray in rice mill | Rice packing, Gallery |
+| `23-rice-sacks-packhouse` | PP & burlap rice export sacks on wooden pallets | Rice packing, Gallery |
 
 ### Extra: Wide Hero Photos (Landscape >= 2000px wide, calm left 40%)
 | File Name (add `.jpg`, `.png`, or `.webp`) | Search Words | Used On |

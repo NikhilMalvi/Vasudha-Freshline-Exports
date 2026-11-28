@@ -88,6 +88,20 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenRfq }) => 
       minOrder: '1 container (FCL)',
       link: '/products/rice',
     },
+    {
+      id: 'groundnuts',
+      product: 'Groundnuts',
+      h1: 'HPS Bold and Java groundnuts, shipped by the container.',
+      sub: 'Sortex-cleaned raw shelled and blanched Indian peanut kernels in jute, PP, or vacuum packs.',
+      img: IMAGES['H4-hero-groundnuts-wide'] || IMAGES.heroGroundnutsWide || IMAGES.groundnutsKernels,
+      color: 'var(--amber)',
+      badgeClass: 'badge-amber',
+      icon: Nut,
+      season: 'Peak Nov–Mar',
+      packing: 'Jute & PP',
+      minOrder: '1 container (FCL)',
+      link: '/products/groundnuts',
+    },
   ];
 
   useEffect(() => {

@@ -53,9 +53,9 @@ export const IMAGES: Record<string, string> = {
   fruitsGrapes: 'https://images.unsplash.com/photo-1596363505729-4190a9506133?auto=format&fit=crop&w=1000&q=80',
   fruitsBananas: 'https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=1000&q=80',
 
-  // 10-vegetable-crate-mixed (Products, Fresh Vegetables page)
-  vegetables: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1200&q=80',
-  '10-vegetable-crate-mixed': 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1200&q=80',
+  // 10-vegetable-crate-mixed (Home, Products, Fresh Vegetables page, Gallery)
+  vegetables: '/images/10-vegetable-crate-mixed.jpg',
+  '10-vegetable-crate-mixed': '/images/10-vegetable-crate-mixed.jpg',
   vegetablesOkra: 'https://images.unsplash.com/photo-1597362925123-77861d3fbac7?auto=format&fit=crop&w=1000&q=80',
   vegetablesGinger: 'https://images.unsplash.com/photo-1566385101042-1a0aa0c1268c?auto=format&fit=crop&w=1000&q=80',
 
@@ -94,6 +94,9 @@ export const IMAGES: Record<string, string> = {
 
   heroRiceWide: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=2000&q=85',
   'H3-hero-rice-wide': 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=2000&q=85',
+
+  heroGroundnutsWide: '/images/H4-hero-groundnuts-wide.jpg',
+  'H4-hero-groundnuts-wide': '/images/H4-hero-groundnuts-wide.jpg',
 
   // Fallback commodity keys
   pomegranates: 'https://images.unsplash.com/photo-1541344999736-83eca272f6fc?auto=format&fit=crop&w=1000&q=80',
@@ -233,6 +236,13 @@ export const SHOPPING_LIST_MAPPING: Record<string, ShoppingListItem> = {
     searchWords: 'rice grains close up landscape OR rice field',
     usedOn: 'Home hero slide 3',
     url: IMAGES['H3-hero-rice-wide'],
+    isWideHero: true,
+  },
+  'H4-hero-groundnuts-wide': {
+    fileName: 'H4-hero-groundnuts-wide',
+    searchWords: 'groundnuts peanuts kernels dark slate wide landscape',
+    usedOn: 'Home hero slide 4',
+    url: IMAGES['H4-hero-groundnuts-wide'],
     isWideHero: true,
   },
   '17-groundnuts-kernels': {

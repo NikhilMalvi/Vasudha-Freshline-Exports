@@ -30,6 +30,7 @@ Place your downloaded stock photos here using the filenames below. Once added, t
 | `H1-hero-pomegranate-wide` | pomegranates wide OR pomegranate cut open landscape | Home hero slide 1 |
 | `H2-hero-onions-wide` | red onions heap OR onions market landscape | Home hero slide 2 |
 | `H3-hero-rice-wide` | rice grains close up landscape OR rice field | Home hero slide 3 |
+| `H4-hero-groundnuts-wide` | groundnuts peanuts kernels dark background landscape | Home hero slide 4 |
 
 ### Photography Guidelines:
 - Natural light and clean, neutral background

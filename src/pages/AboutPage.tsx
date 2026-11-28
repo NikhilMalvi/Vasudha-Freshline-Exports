@@ -127,25 +127,18 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onOpenRfq }) =
 
   const founders = [
     {
-      initials: 'NM',
-      name: 'Nikhil Malvi',
-      title: 'Managing Partner & Export Operations',
-      bio: 'Leads packhouse grading infrastructure, container stuffing protocols, and cold-chain compliance across Western India.',
+      initials: 'PF',
+      name: 'Patel Fenil',
+      title: 'Designated Partner',
+      bio: 'Co-leads Vasudha Freshline Exports LLP, overseeing farm-gate procurement, packhouse grading standards, and container export operations across India.',
       gradient: 'linear-gradient(135deg, var(--leaf) 0%, #2E400E 100%)',
     },
     {
-      initials: 'RP',
-      name: 'Ramesh Patel',
-      title: 'Head of Procurement & Grower Relations',
-      bio: 'Maintains direct ties with certified orchard and farm clusters, ensuring consistent harvest quality and strict residue compliance.',
+      initials: 'SD',
+      name: 'Shriket Ketanbhai Dholu',
+      title: 'Designated Partner',
+      bio: 'Co-leads Vasudha Freshline Exports LLP, directing international buyer relations, statutory export compliance, and scheduled ocean freight dispatch worldwide.',
       gradient: 'linear-gradient(135deg, var(--blue) 0%, #152B6B 100%)',
-    },
-    {
-      initials: 'AS',
-      name: 'Anand Sharma',
-      title: 'Director of Global Trade & Documentation',
-      bio: 'Manages international buyer relationships, phytosanitary clearance, letters of credit, and swift BL dispatch.',
-      gradient: 'linear-gradient(135deg, var(--teal) 0%, #064043 100%)',
     },
   ];
 
@@ -500,7 +493,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onOpenRfq }) =
 
       {/* =====================================================================
           6. MEET THE FOUNDERS (mist section)
-          Intro (C) + Three white cards
+          Intro (C) + Two white cards (Designated Partners)
           ===================================================================== */}
       <section className="section section-mist has-glows">
         <div className="glow-orb glow-plum-tr" aria-hidden="true" />
@@ -519,7 +512,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onOpenRfq }) =
               display: 'grid',
               gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))',
               gap: '32px',
-              marginTop: '48px',
+              maxWidth: '860px',
+              margin: '48px auto 0 auto',
             }}
           >
             {founders.map((f, idx) => (
@@ -579,27 +573,12 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onOpenRfq }) =
                     fontSize: '14px',
                     lineHeight: '22px',
                     color: 'var(--muted)',
-                    margin: '0 0 20px 0',
+                    margin: 0,
                     flexGrow: 1,
                   }}
                 >
                   {f.bio}
                 </p>
-
-                <div style={{ marginTop: 'auto' }}>
-                  <span
-                    className="eyebrow"
-                    style={{
-                      fontSize: '11px',
-                      padding: '3px 10px',
-                      backgroundColor: 'var(--mist)',
-                      color: 'var(--body)',
-                      border: '1px solid var(--line)',
-                    }}
-                  >
-                    Sample
-                  </span>
-                </div>
               </div>
             ))}
           </div>

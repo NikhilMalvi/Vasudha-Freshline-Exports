@@ -16,6 +16,7 @@ import {
   Layers,
   Apple,
   Carrot,
+  Nut,
 } from 'lucide-react';
 import { IMAGES } from '../data/images';
 
@@ -487,15 +488,15 @@ const PRODUCTS_DATA: Record<string, ProductConfig> = {
         icon: Package,
       },
       {
-        id: 'pomegranates',
-        name: 'Pomegranates',
-        category: 'Fresh fruit',
-        path: '/products/pomegranates',
-        img: IMAGES.pomegranatesCut,
-        desc: 'Export-grade fruit packed in cartons.',
-        colorVar: 'var(--crimson)',
-        badgeClass: 'badge-crimson',
-        icon: Sparkles,
+        id: 'groundnuts',
+        name: 'Groundnuts',
+        category: 'Oilseed',
+        path: '/products/groundnuts',
+        img: IMAGES.groundnutsKernels,
+        desc: 'HPS Bold, Java and blanched kernels.',
+        colorVar: 'var(--amber)',
+        badgeClass: 'badge-amber',
+        icon: Nut,
       },
     ],
   },
@@ -923,6 +924,149 @@ const PRODUCTS_DATA: Record<string, ProductConfig> = {
       },
     ],
   },
+
+  groundnuts: {
+    id: 'groundnuts',
+    name: 'Groundnuts',
+    category: 'Oilseed',
+    colorVar: 'var(--amber)',
+    tintVar: 'var(--amber-tint)',
+    badgeClass: 'badge-amber',
+    sentence: 'HPS Bold, Java, and blanched Indian groundnuts processed and packed by container.',
+    mainImage: IMAGES.groundnutsKernels,
+    thumbnails: [
+      IMAGES.groundnutsKernels,
+      IMAGES.groundnutsPods,
+      IMAGES.groundnutsSacks,
+    ],
+    floatingCard: {
+      season: 'Year-round (Peak Nov–Mar)',
+      packing: '25kg / 50kg jute, PP & vacuum',
+      moq: '1 container (FCL)',
+    },
+    keyFacts: {
+      variety: 'Bold (Runner), Java & Blanched',
+      origin: 'Gujarat & Rajasthan, India',
+      packing: '25kg / 50kg jute, PP & vacuum packs',
+      moq: '1 container (FCL)',
+    },
+    itemsWeSupply: [
+      { name: 'Bold HPS (Counts 38/42 – 60/70)', img: IMAGES.groundnutsKernels },
+      { name: 'Java / Spanish (50/60 – 80/90)', img: IMAGES.groundnutsKernels },
+      { name: 'Blanched Whole & Split Kernels', img: IMAGES.groundnutsPods },
+      { name: 'Raw In-Shell Groundnut Pods', img: IMAGES.groundnutsPods },
+      { name: 'Vacuum-Packed Peanut Blocks', img: IMAGES.groundnutsSacks },
+    ],
+    specGroups: [
+      {
+        title: 'PRODUCT',
+        items: [
+          { label: 'Variety', value: 'HPS Bold (38/42, 40/50, 50/60), Java (50/60, 60/70, 70/80, 80/90), Blanched & In-Shell' },
+          { label: 'Origin', value: 'Saurashtra (Gujarat) & Rajasthan, India' },
+          { label: 'Size or grade', value: 'Sortex-cleaned HPS 99.5%+ purity; max moisture 7.0%–8.0%; splits < 1.5%' },
+          { label: 'Colour & safety', value: 'Uniform pinkish-red raw skins or creamy-white blanched; aflatoxin < 4 ppb (EU) / < 15 ppb' },
+        ],
+      },
+      {
+        title: 'PACKING',
+        items: [
+          { label: 'Packing type', value: 'New stitched jute gunny sacks, PP woven bags, or 25kg vacuum-sealed poly blocks in cartons' },
+          { label: 'Net weight', value: '25 kg / 50 kg sacks · 10 kg / 25 kg vacuum master cartons' },
+          { label: 'Labelling', value: 'Crop year, kernel count grade, lot traceability code, and buyer stencil/artwork' },
+        ],
+      },
+      {
+        title: 'SHIPPING',
+        items: [
+          { label: 'Container type', value: '20ft Dry Heavy Freight Container (lined with kraft paper & moisture absorbers)' },
+          { label: 'Quantity per container', value: '19 to 20 Metric Tonnes (Raw HPS Sacks) · 18 to 19 MT (Vacuum Cartons)' },
+          { label: 'Port of loading', value: 'Mundra / Pipavav / Nhava Sheva (JNPT), India' },
+          { label: 'Trade terms', value: 'FOB, CIF, CFR per Incoterms 2020' },
+        ],
+      },
+      {
+        title: 'TERMS',
+        items: [
+          { label: 'Minimum order', value: '1 container (FCL)' },
+          { label: 'Payment terms', value: '30% advance T/T, balance against shipping documents / L/C' },
+          { label: 'Samples', value: 'Count-graded lab samples and IOPEPC / NABL aflatoxin reports on request' },
+        ],
+      },
+    ],
+    months: [
+      { month: 'Jan', status: 'peak' },
+      { month: 'Feb', status: 'peak' },
+      { month: 'Mar', status: 'peak' },
+      { month: 'Apr', status: 'available' },
+      { month: 'May', status: 'available' },
+      { month: 'Jun', status: 'available' },
+      { month: 'Jul', status: 'available' },
+      { month: 'Aug', status: 'available' },
+      { month: 'Sep', status: 'available' },
+      { month: 'Oct', status: 'available' },
+      { month: 'Nov', status: 'peak' },
+      { month: 'Dec', status: 'peak' },
+    ],
+    packingCards: [
+      {
+        title: 'Sortex & Count Calibration',
+        desc: 'Precision gravity separators and optical sorters grading Bold & Java kernels to uniform size counts and 99.5%+ purity.',
+        img: IMAGES.groundnutsKernels,
+      },
+      {
+        title: 'Blanching & In-Shell Grading',
+        desc: 'Peeled creamy-white whole/split kernels and unbroken golden peanut pods sorted for roasters and peanut butter mills.',
+        img: IMAGES.groundnutsPods,
+      },
+      {
+        title: 'Moisture-Safe Sack & Vacuum Packing',
+        desc: 'Packed in breathable jute, woven PP sacks, or vacuum-sealed blocks with hanging desiccants inside lined dry containers.',
+        img: IMAGES.groundnutsSacks,
+      },
+    ],
+    faq: [
+      {
+        q: 'Which groundnut varieties and kernel counts do you export?',
+        a: 'We supply Gujarat Bold (Runner) in counts 38/42, 40/50, 50/60, 60/70 and Java (Spanish) in counts 50/60, 60/70, 70/80, 80/90, as well as Blanched whole/split kernels and raw In-Shell groundnuts.',
+      },
+      {
+        q: 'How do you control moisture and aflatoxin compliance?',
+        a: 'Every batch is cleaned to under 7.5%–8.0% moisture, passed through Sortex optical scanners, and batch-tested by APEDA/IOPEPC-accredited NABL laboratories to meet EU (<4 ppb) and GCC (<15 ppb) import limits.',
+      },
+      {
+        q: 'Can groundnuts be packed in vacuum bags instead of jute sacks?',
+        a: 'Yes. Alongside traditional 25kg/50kg jute and PP bags, we supply 25kg (or 2 x 12.5kg) vacuum-sealed food-grade poly bricks inside 5-ply cartons to prevent rancidity and humidity uptake.',
+      },
+      {
+        q: 'What is the loading capacity per 20ft container?',
+        a: 'A 20ft dry container carries 19 to 20 metric tonnes of shelled Bold/Java groundnut sacks lined with kraft paper and moisture-absorbing silica packs.',
+      },
+    ],
+    relatedProducts: [
+      {
+        id: 'rice',
+        name: 'Rice',
+        category: 'Grain',
+        path: '/products/rice',
+        img: IMAGES.riceGrains,
+        desc: 'Basmati and non-basmati grades.',
+        colorVar: 'var(--saffron)',
+        badgeClass: 'badge-saffron',
+        icon: Layers,
+      },
+      {
+        id: 'spices',
+        name: 'Spices',
+        category: 'Spice',
+        path: '/products/spices',
+        img: IMAGES.spices,
+        desc: 'Whole and ground spices.',
+        colorVar: 'var(--blue)',
+        badgeClass: 'badge-blue',
+        icon: Package,
+      },
+    ],
+  },
 };
 
 export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
@@ -930,7 +1074,8 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
   onNavigate,
   onOpenRfq,
 }) => {
-  const productKey = PRODUCTS_DATA[slug] ? slug : 'pomegranates';
+  const normalizedSlug = slug === 'groundnut' ? 'groundnuts' : slug;
+  const productKey = PRODUCTS_DATA[normalizedSlug] ? normalizedSlug : 'pomegranates';
   const product = PRODUCTS_DATA[productKey];
 
   // Image Gallery state
@@ -1443,7 +1588,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
             </div>
           )}
 
-          {/* Product Specific: Items We Supply (Fresh Fruits and Fresh Vegetables) */}
+          {/* Product Specific: Varieties & Forms Supplied */}
           {product.itemsWeSupply && (
             <div style={{ marginTop: '48px' }}>
               <div style={{ textAlign: 'center', marginBottom: '28px' }}>

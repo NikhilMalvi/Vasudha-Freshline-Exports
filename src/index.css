@@ -41,6 +41,9 @@
   --crimson: #B3263E;
   --crimson-tint: #FBE6EA;
 
+  --amber: #854D1E;
+  --amber-tint: #F8EDE3;
+
   /* FIXED PRODUCT COLOURS (same colour for a product on every page) */
   --prod-pomegranates: var(--crimson);
   --prod-pomegranates-tint: var(--crimson-tint);
@@ -54,6 +57,8 @@
   --prod-fruits-tint: var(--teal-tint);
   --prod-vegetables: var(--leaf);
   --prod-vegetables-tint: var(--leaf-tint);
+  --prod-groundnuts: var(--amber);
+  --prod-groundnuts-tint: var(--amber-tint);
 
   /* STATS & BANNER GRADIENTS */
   --gradient-stats: linear-gradient(100deg, #10104F 0%, #1A2A7C 55%, #0D6B72 100%);
@@ -713,6 +718,7 @@ small, .text-small {
 .badge-blue, .prod-spices { background-color: var(--blue); color: #FFFFFF; }
 .badge-teal, .prod-fruits { background-color: var(--teal); color: #FFFFFF; }
 .badge-leaf, .prod-vegetables { background-color: var(--leaf); color: #FFFFFF; }
+.badge-amber, .prod-groundnuts { background-color: var(--amber); color: #FFFFFF; }
 
 .tint-crimson { background-color: var(--crimson-tint); color: var(--crimson); }
 .tint-plum { background-color: var(--plum-tint); color: var(--plum); }
@@ -720,6 +726,7 @@ small, .text-small {
 .tint-blue { background-color: var(--blue-tint); color: var(--blue); }
 .tint-teal { background-color: var(--teal-tint); color: var(--teal); }
 .tint-leaf { background-color: var(--leaf-tint); color: var(--leaf); }
+.tint-amber { background-color: var(--amber-tint); color: var(--amber); }
 
 /* Glass Key-Facts Card (Allowed ONLY on Home Hero) */
 .glass-keyfacts-card {

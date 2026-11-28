@@ -264,6 +264,13 @@ export const BrochureModal: React.FC<BrochureModalProps> = ({ isOpen, onClose, o
                   <td>40ft Reefer / Air Cargo</td>
                   <td>Year-round</td>
                 </tr>
+                <tr>
+                  <td><strong>Groundnuts</strong></td>
+                  <td>HPS Bold (38/42–60/70), Java & Blanched</td>
+                  <td>25kg / 50kg jute, PP & vacuum packs</td>
+                  <td>20ft Dry GP (~19–20 MT)</td>
+                  <td>Year-round (Peak Nov–Mar)</td>
+                </tr>
               </tbody>
             </table>
           </div>

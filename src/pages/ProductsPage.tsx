@@ -8,6 +8,7 @@ import {
   Package,
   Apple,
   Carrot,
+  Nut,
 } from 'lucide-react';
 import { IMAGES } from '../data/images';
 import { InnerBanner } from '../components/InnerBanner';
@@ -30,6 +31,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
     'Fresh vegetable',
     'Grain',
     'Spice',
+    'Oilseed',
   ];
 
   const productsList = [
@@ -99,6 +101,17 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
       colorVar: 'var(--leaf)',
       icon: Carrot,
     },
+    {
+      id: 'groundnuts',
+      name: 'Groundnuts',
+      category: 'Oilseed',
+      path: '/products/groundnuts',
+      img: IMAGES.groundnutsKernels,
+      desc: 'HPS Bold, Java and blanched kernels in sacks or vacuum packs.',
+      badgeClass: 'badge-amber',
+      colorVar: 'var(--amber)',
+      icon: Nut,
+    },
   ];
 
   const filteredProducts =
@@ -163,7 +176,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
 
       {/* =====================================================================
           3. GRID (Mist with two glows)
-          6 product cards + 7th card with dashed outline: equal heights
+          7 product cards + 8th card with dashed outline: equal heights
           ===================================================================== */}
       <section className="section section-mist has-glows" style={{ paddingTop: '48px', paddingBottom: '88px' }}>
         <div className="glow-orb glow-leaf-tl" aria-hidden="true" />
@@ -231,7 +244,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
               );
             })}
 
-            {/* 7th Card with dashed outline */}
+            {/* 8th Card with dashed outline */}
             <div
               className="card"
               style={{

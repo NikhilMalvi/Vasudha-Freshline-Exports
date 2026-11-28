@@ -73,6 +73,7 @@ export function App() {
       const slug = currentPath.replace('/products/', '');
       return (
         <ProductDetailPage
+          key={slug}
           slug={slug}
           onNavigate={navigateTo}
           onOpenRfq={handleOpenRfq}
@@ -184,11 +185,14 @@ export function App() {
       <WhatsAppFloating onOpenRfq={handleOpenRfq} />
 
       {/* 5. RFQ Modal */}
-      <RfqModal
-        isOpen={isRfqModalOpen}
-        onClose={() => setIsRfqModalOpen(false)}
-        initialProduct={selectedProduct}
-      />
+      {isRfqModalOpen && (
+        <RfqModal
+          key={selectedProduct}
+          isOpen={isRfqModalOpen}
+          onClose={() => setIsRfqModalOpen(false)}
+          initialProduct={selectedProduct}
+        />
+      )}
     </div>
   );
 }

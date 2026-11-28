@@ -28,7 +28,7 @@ export const FaqsPage: React.FC<FaqsPageProps> = ({ onOpenRfq }) => {
       id: 1,
       category: 'Ordering',
       q: 'What do you export?',
-      a: 'We export fresh pomegranates, red onions, Basmati and non-Basmati rice, whole and ground spices, seasonal fresh fruits, and fresh vegetables by full container load (FCL).',
+      a: 'We export fresh pomegranates, red onions, Basmati and non-Basmati rice, whole and ground spices, HPS groundnuts (peanuts), seasonal fresh fruits, and fresh vegetables by full container load (FCL).',
     },
     {
       id: 2,

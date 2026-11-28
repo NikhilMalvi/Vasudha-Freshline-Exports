@@ -11,7 +11,7 @@ export const BuyerFaq: React.FC<BuyerFaqProps> = ({ onOpenRfq }) => {
   const faqs = [
     {
       q: 'What is the Minimum Order Quantity (MOQ)?',
-      a: 'We sell strictly wholesale commercial volumes by full container load (FCL). Our minimum order is one 20ft dry GP container for non-perishables (milled rice, whole spices, pulses) or one 40ft High Cube Reefer container for temperature-managed fresh produce (pomegranates, onions, table grapes, fresh vegetables). We do not supply loose retail parcels or LCL consolidation.',
+      a: 'We sell strictly wholesale commercial volumes by full container load (FCL). Our minimum order is one 20ft dry GP container for non-perishables (milled rice, groundnuts, whole spices, pulses) or one 40ft High Cube Reefer container for temperature-managed fresh produce (pomegranates, onions, table grapes, fresh vegetables). We do not supply loose retail parcels or LCL consolidation.',
     },
     {
       q: 'Which Incoterms do you support?',

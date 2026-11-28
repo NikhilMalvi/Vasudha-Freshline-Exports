@@ -98,6 +98,15 @@ export const IMAGES: Record<string, string> = {
   // Fallback commodity keys
   pomegranates: 'https://images.unsplash.com/photo-1541344999736-83eca272f6fc?auto=format&fit=crop&w=1000&q=80',
   rice: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1000&q=80',
+
+  // 17-19: Groundnuts (Products index, Home, Groundnuts detail, Gallery)
+  groundnuts: '/images/17-groundnuts-kernels.jpg',
+  groundnutsKernels: '/images/17-groundnuts-kernels.jpg',
+  '17-groundnuts-kernels': '/images/17-groundnuts-kernels.jpg',
+  groundnutsPods: '/images/18-groundnuts-blanched-pods.jpg',
+  '18-groundnuts-blanched-pods': '/images/18-groundnuts-blanched-pods.jpg',
+  groundnutsSacks: '/images/19-groundnuts-sacks.jpg',
+  '19-groundnuts-sacks': '/images/19-groundnuts-sacks.jpg',
 };
 
 export interface ShoppingListItem {
@@ -225,5 +234,23 @@ export const SHOPPING_LIST_MAPPING: Record<string, ShoppingListItem> = {
     usedOn: 'Home hero slide 3',
     url: IMAGES['H3-hero-rice-wide'],
     isWideHero: true,
+  },
+  '17-groundnuts-kernels': {
+    fileName: '17-groundnuts-kernels',
+    searchWords: 'raw peanut groundnut kernels wooden scoop',
+    usedOn: 'Home, Products, Groundnuts page',
+    url: IMAGES['17-groundnuts-kernels'],
+  },
+  '18-groundnuts-blanched-pods': {
+    fileName: '18-groundnuts-blanched-pods',
+    searchWords: 'peanuts groundnuts in shell blanched kernels',
+    usedOn: 'Groundnuts page, Gallery',
+    url: IMAGES['18-groundnuts-blanched-pods'],
+  },
+  '19-groundnuts-sacks': {
+    fileName: '19-groundnuts-sacks',
+    searchWords: 'groundnut jute pp export sacks pallets',
+    usedOn: 'Groundnuts packing, Gallery',
+    url: IMAGES['19-groundnuts-sacks'],
   },
 };

@@ -79,6 +79,15 @@ const PRODUCTS_DATA: ProductItem[] = [
     category: 'Fresh vegetable',
     typicalContainer: '40 ft',
   },
+  {
+    id: 'groundnuts',
+    name: 'Groundnuts',
+    color: 'var(--amber)',
+    colorHex: '#854D1E',
+    tint: 'var(--amber-tint)',
+    category: 'Oilseed',
+    typicalContainer: '20 ft',
+  },
 ];
 
 export const CalculatorPage: React.FC<CalculatorPageProps> = ({
@@ -607,7 +616,7 @@ export const CalculatorPage: React.FC<CalculatorPageProps> = ({
                       20 tonnes
                     </td>
                     <td style={{ padding: '16px 18px', color: 'var(--muted)' }}>
-                      Basmati rice, non-Basmati rice, whole & ground spices in sacks
+                      Basmati rice, non-Basmati rice, groundnuts, whole & ground spices in sacks
                     </td>
                     <td style={{ padding: '16px 18px', color: 'var(--muted)' }}>
                       Standard Dry Van (General Purpose)

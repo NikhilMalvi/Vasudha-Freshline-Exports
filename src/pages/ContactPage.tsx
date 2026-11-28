@@ -47,6 +47,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate, onOpenRfq 
     'Spices',
     'Fresh fruits',
     'Fresh vegetables',
+    'Groundnuts',
   ];
 
   const handleInputChange = (

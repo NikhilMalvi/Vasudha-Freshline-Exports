@@ -119,6 +119,27 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
       img: IMAGES.pomegranatesCut,
       caption: 'Export cartons strapped on treated fumigated pallets.',
     },
+    {
+      id: 13,
+      title: 'Raw shelled Bold & Java groundnuts',
+      category: 'Sourcing',
+      img: IMAGES.groundnutsKernels,
+      caption: 'Sortex-cleaned Indian peanut kernels inspected for size counts.',
+    },
+    {
+      id: 14,
+      title: 'In-shell pods and blanched groundnuts',
+      category: 'Sourcing',
+      img: IMAGES.groundnutsPods,
+      caption: 'Unbroken golden shells alongside blanched cream-white kernels.',
+    },
+    {
+      id: 15,
+      title: 'Groundnut sacks in clean warehouse',
+      category: 'Packing',
+      img: IMAGES.groundnutsSacks,
+      caption: 'Stitched PP and burlap jute sacks stacked on export pallets.',
+    },
   ];
 
   const filteredItems =

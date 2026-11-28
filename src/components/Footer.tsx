@@ -121,6 +121,11 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate = () => {} }) => {
                   Fresh vegetables
                 </button>
               </li>
+              <li>
+                <button type="button" onClick={() => onNavigate('/products/groundnuts')}>
+                  Groundnuts
+                </button>
+              </li>
             </ul>
           </div>
 

@@ -183,6 +183,7 @@ export const RfqModal: React.FC<RfqModalProps> = ({ isOpen, onClose, initialProd
                   <option value="Spices">Indian Spices</option>
                   <option value="Fresh fruits">Fresh Seasonal Fruits</option>
                   <option value="Fresh vegetables">Fresh Vegetables</option>
+                  <option value="Groundnuts">Groundnuts (Bold, Java & Blanched)</option>
                 </select>
               </div>
 

@@ -27,6 +27,7 @@ export const QuickContactDrawer: React.FC<QuickContactDrawerProps> = ({
     { name: 'Indian Spices', slug: '/products/spices' },
     { name: 'Fresh Seasonal Fruits', slug: '/products/fresh-fruits' },
     { name: 'Fresh Vegetables', slug: '/products/fresh-vegetables' },
+    { name: 'Groundnuts (Bold & Java)', slug: '/products/groundnuts' },
   ];
 
   const handleWhatsAppQuick = () => {

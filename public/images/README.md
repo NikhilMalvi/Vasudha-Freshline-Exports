@@ -20,6 +20,9 @@ Place your downloaded stock photos here using the filenames below. Once added, t
 | `14-container-ship-port` | Container ship at port | Home, Gallery |
 | `15-container-loading` | Loading container with forklift | Gallery, Packing sections |
 | `16-documents-desk` | Paperwork documents desk & pen | Certificates hero |
+| `17-groundnuts-kernels` | Raw shelled groundnut kernels in wooden scoop | Home, Products, Groundnuts page |
+| `18-groundnuts-blanched-pods` | Unshelled groundnut pods & blanched kernels | Groundnuts page, Gallery |
+| `19-groundnuts-sacks` | Jute and PP sacks of groundnuts on pallets | Groundnuts packing, Gallery |
 
 ### Extra: Wide Hero Photos (Landscape >= 2000px wide, calm left 40%)
 | File Name (add `.jpg`, `.png`, or `.webp`) | Search Words | Used On |

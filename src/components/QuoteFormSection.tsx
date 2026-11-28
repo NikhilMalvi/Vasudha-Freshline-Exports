@@ -213,6 +213,7 @@ export const QuoteFormSection: React.FC<QuoteFormSectionProps> = ({ initialProdu
                       <option value="Spices">Spices</option>
                       <option value="Fresh fruits">Fresh fruits</option>
                       <option value="Fresh vegetables">Fresh vegetables</option>
+                      <option value="Groundnuts">Groundnuts</option>
                     </select>
                   </div>
 

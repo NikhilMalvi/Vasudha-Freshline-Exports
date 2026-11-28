@@ -22,6 +22,8 @@ import {
   Boxes,
   KeyRound,
   Quote,
+  Nut,
+  HelpCircle,
 } from 'lucide-react';
 import { IMAGES } from '../data/images';
 
@@ -823,6 +825,81 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenRfq }) => 
                   </button>
                 </div>
               </div>
+            </div>
+
+            {/* 7. Groundnuts (Amber) */}
+            <div className="card">
+              <div className="card-img-wrap" style={{ position: 'relative', overflow: 'visible' }}>
+                <img src={IMAGES.groundnutsKernels} alt="Indian raw and shelled groundnuts" className="card-img" />
+                <div className="card-icon-badge badge-amber" title="Groundnuts">
+                  <Nut size={22} />
+                </div>
+              </div>
+              <div style={{ marginTop: '18px', display: 'flex', flexDirection: 'column', gap: '8px', flexGrow: 1 }}>
+                <div>
+                  <span className="eyebrow" style={{ fontSize: '11px', padding: '4px 10px' }}>
+                    Oilseed
+                  </span>
+                </div>
+                <h3>Groundnuts</h3>
+                <p style={{ fontSize: '15px', color: 'var(--muted)', flexGrow: 1 }}>
+                  HPS Bold, Java and blanched kernels for export.
+                </p>
+                <div style={{ marginTop: '12px' }}>
+                  <button
+                    type="button"
+                    className="link"
+                    onClick={() => onNavigate('/products/groundnuts')}
+                    style={{ background: 'none', border: 'none', padding: 0, color: 'var(--amber)' }}
+                  >
+                    <span>Explore</span>
+                    <ArrowRight size={15} />
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            {/* 8. Custom Sourcing CTA Card (balances 3-col grid row) */}
+            <div
+              className="card"
+              style={{
+                backgroundColor: 'var(--white)',
+                border: '2px dashed var(--line)',
+                boxShadow: 'none',
+                display: 'flex',
+                flexDirection: 'column',
+                justifyContent: 'center',
+                alignItems: 'center',
+                textAlign: 'center',
+                padding: '40px 28px',
+                boxSizing: 'border-box',
+              }}
+            >
+              <div
+                className="icon-circle"
+                style={{
+                  width: '56px',
+                  height: '56px',
+                  minWidth: '56px',
+                  backgroundColor: 'var(--mist)',
+                  color: 'var(--navy)',
+                  marginBottom: '18px',
+                }}
+              >
+                <HelpCircle size={28} />
+              </div>
+              <h3 style={{ marginBottom: '8px', fontSize: '21px' }}>Looking for another commodity?</h3>
+              <p style={{ fontSize: '14px', color: 'var(--muted)', marginBottom: '24px', maxWidth: '280px' }}>
+                Explore full export specifications or ask us for customized bulk produce packing.
+              </p>
+              <button
+                type="button"
+                className="btn-secondary"
+                onClick={() => onNavigate('/products')}
+              >
+                <span>View all products</span>
+                <ArrowRight size={15} />
+              </button>
             </div>
           </div>
         </div>
@@ -1764,6 +1841,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenRfq }) => 
                       <option value="Spices">Spices</option>
                       <option value="Fresh fruits">Fresh fruits</option>
                       <option value="Fresh vegetables">Fresh vegetables</option>
+                      <option value="Groundnuts">Groundnuts</option>
                     </select>
                   </div>
 

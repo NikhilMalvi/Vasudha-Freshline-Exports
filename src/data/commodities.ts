@@ -804,4 +804,108 @@ export const PRODUCTS_DATA: Record<string, ProductDetailData> = {
     ],
     relatedSlugs: ['onions', 'fresh-fruits'],
   },
+
+  groundnuts: {
+    slug: 'groundnuts',
+    name: 'Groundnuts',
+    category: 'Oilseed',
+    eyebrow: 'OILSEED & PEANUTS',
+    oneLiner: 'HPS Bold, Java, and Blanched Indian groundnuts sorted and shipped in full containers.',
+    shortSummary: 'Machine-cleaned and Sortex-graded Gujarat Bold and Java peanut kernels harvested under low-moisture protocols. Strictly compliant with EU (<4 ppb) and GCC (<15 ppb) aflatoxin export ceilings.',
+    origin: 'Saurashtra (Gujarat) & Rajasthan, India',
+    seasonSummary: 'Kharif harvest peak November–March · Summer crop April–June · Year-round stored dispatch.',
+    keyFacts: [
+      { label: 'Varieties', value: 'Bold (Runner), Java (Spanish), Blanched & In-Shell' },
+      { label: 'Origin', value: 'Gujarat & Rajasthan, India' },
+      { label: 'Kernel Counts', value: '38/42, 40/50, 50/60, 60/70, 70/80, 80/90 per oz' },
+      { label: 'Packing', value: '25 kg / 50 kg new jute, PP bags & vacuum cartons' },
+      { label: 'Container Load', value: '19 – 20 MT per 20ft Heavy Dry Container' },
+    ],
+    specs: [
+      {
+        group: 'PRODUCT',
+        rows: [
+          { label: 'Varieties Supplied', value: 'HPS Bold (Runner), Java (Spanish), Red Natal, Blanched Whole/Splits, In-Shell' },
+          { label: 'Counts per Ounce', value: 'Bold: 38/42, 40/50, 50/60, 60/70 · Java: 50/60, 60/70, 70/80, 80/90' },
+          { label: 'Moisture & Foreign Matter', value: 'Moisture max 7.0%–8.0% · Foreign matter < 0.25% (Sortex 99.5%+)' },
+          { label: 'Aflatoxin Compliance', value: 'NABL/IOPEPC certified (< 4 ppb for EU / < 15 ppb for GCC & SE Asia)' },
+        ],
+      },
+      {
+        group: 'PACKING',
+        rows: [
+          { label: 'Bulk Bag Formats', value: '25 kg / 50 kg new food-grade jute gunny bags or woven PP sacks' },
+          { label: 'Vacuum Blocks', value: '25 kg / 12.5 kg x 2 vacuum-sealed PE bricks inside 5-ply master cartons' },
+          { label: 'Container Protection', value: 'Heavy kraft paper wall lining with hanging silica-gel desiccants' },
+        ],
+      },
+      {
+        group: 'SHIPPING',
+        rows: [
+          { label: 'Container Type', value: '20ft Dry General Purpose Container (water-tight inspected)' },
+          { label: 'Payload per 20ft FCL', value: '19 – 20 Metric Tonnes (Raw HPS Sacks) · 18 – 19 MT (Vacuum Cartons)' },
+          { label: 'Port of Loading', value: 'Mundra / Pipavav / Nhava Sheva (JNPT), India' },
+          { label: 'Incoterms Offered', value: 'FOB, CIF, CFR per Incoterms 2020' },
+        ],
+      },
+      {
+        group: 'TERMS',
+        rows: [
+          { label: 'Minimum Order Quantity', value: '1 Full Container Load (20ft FCL)' },
+          { label: 'Payment Terms', value: '30% advance T/T + balance against BL / Irrevocable L/C at sight' },
+          { label: 'Sample Policy', value: 'Count-graded lab samples and pre-shipment SGS/NABL test reports on request' },
+        ],
+      },
+    ],
+    seasonalityMonths: ['peak', 'peak', 'peak', 'available', 'available', 'available', 'available', 'available', 'available', 'available', 'peak', 'peak'],
+    seasonalityNote: 'Main Kharif harvest runs November to March, supplemented by summer Zaid crop April–June and humidity-controlled warehouse stock year-round.',
+    packingPhotos: [
+      {
+        label: 'Raw shelled Bold & Java groundnut kernels on sorting stone surface',
+        subtext: 'Documentary photograph · Natural daylight · 4:3',
+        aspectRatio: '3:2',
+        src: IMAGES.groundnutsKernels,
+      },
+      {
+        label: 'Golden in-shell groundnuts alongside blanched split and whole kernels',
+        subtext: 'Documentary photograph · Neutral linen inspection table · 4:3',
+        aspectRatio: '3:2',
+        src: IMAGES.groundnutsPods,
+      },
+      {
+        label: 'Stitched PP & burlap jute export sacks staged on wooden pallets',
+        subtext: 'Documentary photograph · Clean packhouse staging · 3:2',
+        aspectRatio: '3:2',
+        src: IMAGES.groundnutsSacks,
+      },
+    ],
+    qualityCertifications: [
+      'APEDA & IOPEPC Aflatoxin Analysis Certificate',
+      'Official Phytosanitary Certificate (Plant Quarantine)',
+      'Certificate of Origin & Fumigation Certificate',
+      'Moisture & Admixture Inspection Report (SGS/Geo-Chem optional)',
+    ],
+    documentsSupplied: [
+      'Clean on Board Ocean Bill of Lading',
+      'Commercial Invoice & Detailed Packing List',
+      'Official Phytosanitary & Fumigation Certificates',
+      'Certificate of Origin',
+      'Batch Aflatoxin & Moisture Test Certificate',
+    ],
+    faqs: [
+      {
+        question: 'Which groundnut count grades are most popular for export?',
+        answer: 'For roasting and peanut butter manufacturing we primarily export Bold 40/50 and 50/60 along with Java 50/60, 60/70, and 80/90 kernels, plus blanched whole and split grades.',
+      },
+      {
+        question: 'How are moisture and aflatoxin verified before shipping?',
+        answer: 'Every processing lot is Sortex-cleaned, dried below 7.5% moisture, and lab-tested at NABL/APEDA-accredited labs prior to stuffing so aflatoxin limits remain well within destination port rules.',
+      },
+      {
+        question: 'Do you pack groundnuts in vacuum blocks or jute sacks?',
+        answer: 'Both. We ship bulk shelled HPS kernels in 25kg/50kg jute or PP bags and also supply 25kg nitrogen/vacuum-packed blocks in corrugated cartons for humid sea corridors.',
+      },
+    ],
+    relatedSlugs: ['rice', 'spices'],
+  },
 };

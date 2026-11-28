@@ -157,7 +157,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onOpenRfq }) =
       <InnerBanner
         pill="About us"
         title="From Indian farms to your port."
-        subtitle="Vasudha Freshline Exports LLP ships pomegranates, onions, rice, spices, fruits and vegetables by the container to importers and wholesalers."
+        subtitle="Vasudha Freshline Exports LLP ships pomegranates, onions, rice, spices, groundnuts, fruits and vegetables by the container to importers and wholesalers."
       />
 
       {/* =====================================================================

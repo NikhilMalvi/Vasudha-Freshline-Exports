@@ -11,7 +11,9 @@ import {
   Layers,
   Sparkles,
   Apple,
-  Carrot
+  Carrot,
+  Nut,
+  LayoutGrid,
 } from 'lucide-react';
 
 interface HeaderProps {
@@ -96,6 +98,18 @@ export const Header: React.FC<HeaderProps> = ({
       path: '/products/fresh-vegetables',
       desc: 'Cold-chain green and root vegetables',
       icon: Carrot,
+    },
+    {
+      name: 'Groundnuts',
+      path: '/products/groundnuts',
+      desc: 'HPS Bold, Java and blanched peanut kernels',
+      icon: Nut,
+    },
+    {
+      name: 'All Products',
+      path: '/products',
+      desc: 'Browse full catalog & filter by category',
+      icon: LayoutGrid,
     },
   ];
 
